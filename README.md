@@ -55,7 +55,7 @@ const covidLow = rateOn(bundledHistory, '2020-06-01');
 console.log(covidLow?.rate, covidLow?.effectiveFrom);
 ```
 
-`getBankRate()` resolves to an object like this, with every date an ISO string:
+`getBankRate()` resolves to an object like this one, for 28 September 2026, with every date an ISO string:
 
 ```ts
 {
